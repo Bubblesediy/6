@@ -1,0 +1,9 @@
+# Node / build artifacts
+build/node_modules/
+build/package-lock.json
+build/book.html
+build/*.png
+build/nssrpm/
+
+# OS
+.DS_Store

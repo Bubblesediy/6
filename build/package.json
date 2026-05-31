@@ -1,0 +1,14 @@
+{
+  "name": "blue-hour-pdf-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds the premium PDF for The Blue Hour Between Us",
+  "scripts": {
+    "build": "node build-pdf.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0",
+    "playwright": "^1.49.0"
+  }
+}
